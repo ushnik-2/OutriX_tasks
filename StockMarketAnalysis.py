@@ -14,7 +14,7 @@ def fetch_and_prepare_data(ticker, start_date, end_date):
     return df
 
 ticker_symbol = "AAPL"
-stock_data = fetch_and_prepare_data(ticker_symbol, "2024-01-01", "2026-07-01")
+stock_data = fetch_and_prepare_data(ticker_symbol, "2026-06-01", "2026-07-10")
 
 fig = make_subplots(
     rows=2, cols=1, 
